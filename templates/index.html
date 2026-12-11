@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - ZuriMart</title>
+
+{%  load static %}
+
+<link rel="stylesheet" href="{%  static 'css/index.css'%}">
+
+
+<style>
+
+    img{
+        width: 200px;
+        height: 300px;
+    }
+
+
+</style>
+
+
+</head>
+<body>
+
+    <h1 style="text-align: center;">Welcome to ZuriMart</h1>
+
+     <a href="{% url 'contact'  %}">Contact Us</a>
+
+      <a href="{% url 'about'  %}">About Us</a>
+
+      <a href="/services">Our Services</a>
+
+     <br>
+
+
+
+    <img src="{%     static 'images/image.png'  %}" alt="">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, delectus magnam! Quia magni, deserunt aut necessitatibus optio consequuntur blanditiis consequatur cumque cum ducimus, quibusdam alias debitis provident eaque doloremque aliquid!
+    Mollitia cupiditate libero inventore quam vel ducimus harum in nulla dolore obcaecati tenetur ullam sit provident neque, necessitatibus, consequuntur quas natus maxime corporis odio? Ex fugiat eius iste incidunt repudiandae!
+    Nobis consequatur eos aperiam quam! Nulla laborum sed, aut, maiores facilis repudiandae quia, amet id sequi dolorum odit voluptatibus! Animi adipisci soluta asperiores officiis fugit quia quos eum laboriosam alias?</p>
+
+
+    <button>View More</button>
+    
+</body>
+</html>
